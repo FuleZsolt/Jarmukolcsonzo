@@ -1,0 +1,6 @@
+@hostname = http://localhost:5182/api
+
+GET {{hostname}}/jarmuvek/
+Accept: application/json
+
+###
